@@ -31,9 +31,10 @@ The project also includes an interactive web application built with Streamlit, a
 8. Model Deployment using Streamlit
 
 ## Model Performance
-- **Evaluation Metric:** RMSLE
-- **RMSLE Score:** 0.1539
 
+- **Evaluation Metric:** RMSLE
+- **RMSLE Score:** 0.14398
+- 
 ## Live Application
 ## Application Screenshot
 
