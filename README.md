@@ -35,6 +35,10 @@ The project also includes an interactive web application built with Streamlit, a
 - **RMSLE Score:** 0.1539
 
 ## Live Application
+## Application Screenshot
+
+![House Price Prediction Application](image-house-price-prediction.png)
+
 [House Price Prediction – Streamlit App](https://house-price-prediction-purnank.streamlit.app/)
 
 ## Project Structure
